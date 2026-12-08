@@ -1,0 +1,16 @@
+# Arquivos compilados Java
+*.class
+bin/
+out/
+target/
+build/
+
+# Configurações locais de IDE
+.idea/
+.vscode/
+*.iml
+
+# Sistema operacional
+.DS_Store
+Thumbs.db
+desktop.ini
