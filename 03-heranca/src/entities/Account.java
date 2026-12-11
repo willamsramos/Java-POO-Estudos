@@ -27,6 +27,10 @@ public class Account {
     return  titular;
   }
 
+  public String getTitular() {
+    return titular;
+  }
+
   public void setTiluar(String titular) {
     this. titular = titular;
   }

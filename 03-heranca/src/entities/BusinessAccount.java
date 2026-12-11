@@ -23,9 +23,7 @@ public class BusinessAccount extends Account {
 
   public void emprestimo(Double quantidade) {
     if (quantidade <= limiteDeEmprestimo) {
-      saldo = quantidade - 10.0;
+      saldo += quantidade - 10.0;
     }
-
   }
-
 }

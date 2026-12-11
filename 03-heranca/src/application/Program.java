@@ -1,15 +1,13 @@
 package application;
 
-import entities.ContaEmpresarial;
+import entities.BusinessAccount;
 
 public class Program {
   static void main(String[] args) {
 
-    ContaEmpresarial contaEmpresarial = new ContaEmpresarial
-            (8010, 0.0, "Alex Brown",
-                    500.00);
+    BusinessAccount businessAccount = new BusinessAccount(1001, 0.0, "João", 500.0);
 
-    System.out.println(contaEmpresarial.getLimiteDeEmprestimo());
+    System.out.println(businessAccount.getLimiteDeEmprestimo());
 
   }
 
