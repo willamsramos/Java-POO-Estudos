@@ -57,7 +57,7 @@ public class Account {
   }
 
   // Retira uma quantia do saldo e cobra uma taxa de 5.0
-  public void whithdraw(double quantia) {
+  public void withdraw(double quantia) {
     saldo -= quantia + 5.0;
   }
 

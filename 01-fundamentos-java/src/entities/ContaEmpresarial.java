@@ -1,15 +1,12 @@
 package entities;
 
-public class ContaEmpresarial extends Conta {
+// Versão em português de BusinessAccount, mantida para estudo
+public class ContaEmpresarial extends Account {
 
   private Double limiteDeEmprestimo;
 
-  public ContaEmpresarial() {
-    super();
-  }
-
-  public ContaEmpresarial(Integer numero, Double saldo, String titular, Double limiteDeEmprestimo) {
-    super(numero, saldo, titular);
+  public ContaEmpresarial(Integer numero, Double depositoInicial, String titular, Double limiteDeEmprestimo) {
+    super(numero, titular, depositoInicial);
     this.limiteDeEmprestimo = limiteDeEmprestimo;
   }
 
@@ -23,7 +20,7 @@ public class ContaEmpresarial extends Conta {
 
   public void emprestimo(Double quantidade) {
     if (quantidade <= limiteDeEmprestimo) {
-      saldo = quantidade - 10.0;
+      deposito(quantidade - 10.0);
     }
 
   }

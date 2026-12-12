@@ -45,7 +45,7 @@ public class ProgramCount {
     System.out.println();
     System.out.print("Insira um valor de retirada: ");
     double valorRetirada = sc.nextDouble();
-    account.whithdraw(valorRetirada);
+    account.withdraw(valorRetirada);
     System.out.println("Dados atualizados da conta: ");
     System.out.println(account);
 
