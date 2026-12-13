@@ -6,9 +6,7 @@ import entities.Worker;
 import entities.enums.WorkerLevel;
 import java.text.ParseException;
 import java.text.SimpleDateFormat;
-import java.util.ArrayList;
 import java.util.Date;
-import java.util.List;
 import java.util.Locale;
 import java.util.Scanner;
 
@@ -33,7 +31,6 @@ public class Program01 {
     System.out.print("Quantos contratos esse trabalhador tem? ");
     int n = sc.nextInt();
     SimpleDateFormat sdf = new SimpleDateFormat("dd/MM/yyyy");
-    List<HourContract> contracts = new ArrayList<>();
 
     for (int i = 0; i < n; i++) {
       System.out.println("Entre com os dados do contrato #" + (i + 1) + " data:");
@@ -44,7 +41,7 @@ public class Program01 {
       System.out.println("Duração (horas): ");
       int hours = sc.nextInt(); 
       HourContract contract = new HourContract(contractDate, valuePerHour, hours);
-      contracts.add(contract);
+      worker.addContrato(contract);
     }
 
     System.out.println();
