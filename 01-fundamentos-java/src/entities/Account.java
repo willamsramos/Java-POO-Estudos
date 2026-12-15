@@ -10,9 +10,13 @@ public class Account {
   // Nome do titular da conta
   private String titular;
   // Saldo atual da conta
-  private double saldo;
+  protected double saldo;
 
   // ===== CONSTRUTORES =====
+
+  public Account() {
+    this(0, "");
+  }
 
   // Construtor que inicializa número e titular, com saldo zerado
   public Account(int numero, String titular) {
@@ -25,6 +29,12 @@ public class Account {
     this.numero = numero;
     this.titular = titular;
     deposito(depositoInicial);
+  }
+
+  public Account(int numero, double saldo, String titular) {
+    this.numero = numero;
+    this.titular = titular;
+    deposito(saldo);
   }
 
   // ===== GETTERS E SETTERS =====

@@ -4,7 +4,12 @@ public class BusinessAccount extends Account {
 
   private Double limiteDeEmprestimo;
 
-  public BusinessAccount(Integer numero, Double depositoInicial, String titular, Double limiteDeEmprestimo) {
+  public BusinessAccount() {
+    super();
+  }
+
+  public BusinessAccount(Integer numero, Double depositoInicial,
+                         String titular, Double limiteDeEmprestimo) {
     super(numero, titular, depositoInicial);
     this.limiteDeEmprestimo = limiteDeEmprestimo;
   }
@@ -21,7 +26,5 @@ public class BusinessAccount extends Account {
     if (quantidade <= limiteDeEmprestimo) {
       deposito(quantidade - 10.0);
     }
-
   }
-
 }

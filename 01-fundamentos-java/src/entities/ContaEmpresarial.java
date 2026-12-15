@@ -5,7 +5,12 @@ public class ContaEmpresarial extends Account {
 
   private Double limiteDeEmprestimo;
 
-  public ContaEmpresarial(Integer numero, Double depositoInicial, String titular, Double limiteDeEmprestimo) {
+  public ContaEmpresarial() {
+    super();
+  }
+
+  public ContaEmpresarial(Integer numero, Double depositoInicial,
+                          String titular, Double limiteDeEmprestimo) {
     super(numero, titular, depositoInicial);
     this.limiteDeEmprestimo = limiteDeEmprestimo;
   }
@@ -22,7 +27,5 @@ public class ContaEmpresarial extends Account {
     if (quantidade <= limiteDeEmprestimo) {
       deposito(quantidade - 10.0);
     }
-
   }
-
 }
