@@ -1,7 +1,7 @@
 package application;
 
 import entities.Employee;
-import entities.OutsoucedEmpleyee;
+import entities.OutsourcedEmployee;
 import java.util.ArrayList;
 import java.util.List;
 import java.util.Locale;
@@ -32,7 +32,7 @@ public class Program {
       if (ch == 's') {
         System.out.print("Taxa adicional: ");
         double additionalCharge = sc.nextDouble();
-        list.add(new OutsoucedEmpleyee(name, hours, valuePerHour, additionalCharge));
+        list.add(new OutsourcedEmployee(name, hours, valuePerHour, additionalCharge));
       } else {
         list.add(new Employee(name, hours, valuePerHour));
       }

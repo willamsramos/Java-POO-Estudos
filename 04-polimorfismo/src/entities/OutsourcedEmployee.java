@@ -1,14 +1,14 @@
 package entities;
 
-public class OutsoucedEmpleyee extends Employee {
+public class OutsourcedEmployee extends Employee {
 
   private Double additionalCharge;
 
-  public OutsoucedEmpleyee() {
+  public OutsourcedEmployee() {
     super();
   }
 
-  public OutsoucedEmpleyee(String name, Integer hours, Double valuePerHour, Double additionalCharge) {
+  public OutsourcedEmployee(String name, Integer hours, Double valuePerHour, Double additionalCharge) {
     super(name, hours, valuePerHour);
     this.additionalCharge = additionalCharge;
   }
