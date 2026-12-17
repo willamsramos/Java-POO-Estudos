@@ -1,7 +1,8 @@
-package application;
+package exercicio01.application;
 
-import entities.Employee;
-import entities.OutsourcedEmployee;
+import exercicio01.entities.Employee;
+import exercicio01.entities.OutsourcedEmployee;
+
 import java.util.ArrayList;
 import java.util.List;
 import java.util.Locale;
