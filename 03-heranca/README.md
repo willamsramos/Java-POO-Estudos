@@ -1,21 +1,27 @@
-# Herança, upcasting e downcasting
+# 03 — Herança
 
-Esta pasta reúne os códigos e exercícios estudados neste tópico.
+Módulo sobre reaproveitar código com herança e tratar objetos de subclasses como se fossem da classe mãe.
+
+## O que foi estudado
+
+- Herança com `extends` e chamada ao construtor da superclasse com `super`
+- Upcasting e downcasting, com verificação usando `instanceof`
+- Sobreposição de métodos (`@Override`) e uso do `super` dentro do método sobrescrito
+- Classes e métodos `final`
+- Conta comum, conta poupança e conta empresarial como exemplo de hierarquia
+
+## Exercícios em destaque
+
+- `application/Program` — contas com upcasting e downcasting
+- `sobreposicao/` — saque com comportamento diferente em cada tipo de conta
+- `classesemetodosfinal/` — efeito do `final` em classes e métodos
 
 ## Organização
 
-- `src/`: códigos-fonte Java.
-- `application/`: programas utilizados para executar e testar os exemplos.
-- `entities/`: classes que representam os objetos do domínio.
-- `util/`: classes auxiliares, quando existirem.
-
-## Como estudar
-
-1. Leia o código e tente explicar o que cada classe faz.
-2. Execute os programas e observe os resultados.
-3. Faça alterações pequenas para testar seu entendimento.
-4. Registre abaixo suas próprias anotações e dúvidas.
+- `src/application/` e `src/entities/` — exemplos principais de herança
+- `src/sobreposicao/` — exercício de sobreposição de métodos
+- `src/classesemetodosfinal/` — exercício de classes e métodos `final`
 
 ## Minhas anotações
 
-> Complete esta seção com suas explicações, exemplos e dúvidas conforme avançar nas aulas.
+> Espaço para registrar dúvidas e revisões deste módulo.

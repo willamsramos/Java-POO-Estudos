@@ -1,21 +1,28 @@
-# Enums e composição
+# 02 — Enums e composição
 
-Esta pasta reúne os códigos e exercícios estudados neste tópico.
+Neste módulo o foco foi modelar objetos que se relacionam: um objeto dentro do outro (composição) e tipos com valores fixos (enums).
+
+## O que foi estudado
+
+- Enumerações (`enum`) e conversão de texto para enum com `valueOf`
+- Composição: objetos que contêm outros objetos e listas
+- Relacionamento um-para-muitos (um pedido com vários itens, um trabalhador com vários contratos)
+- Datas com `Date`, `Calendar` e `SimpleDateFormat`
+- Encapsulamento de listas internas
+
+## Exercícios em destaque
+
+- `Program01` — trabalhador, departamento e contratos por hora, com cálculo de renda por mês
+- `Program02` — pedido com itens, status (`OrderStatus`) e total
+- `Program03` — post com comentários
+- `Program04` — biblioteca com livros e autores
 
 ## Organização
 
-- `src/`: códigos-fonte Java.
-- `application/`: programas utilizados para executar e testar os exemplos.
-- `entities/`: classes que representam os objetos do domínio.
-- `util/`: classes auxiliares, quando existirem.
-
-## Como estudar
-
-1. Leia o código e tente explicar o que cada classe faz.
-2. Execute os programas e observe os resultados.
-3. Faça alterações pequenas para testar seu entendimento.
-4. Registre abaixo suas próprias anotações e dúvidas.
+- `src/application/` — programas executáveis (`main`)
+- `src/entities/` — classes do domínio (`Worker`, `Order`, `Post` etc.)
+- `src/entities/enums/` — enumerações (`WorkerLevel`, `OrderStatus`)
 
 ## Minhas anotações
 
-> Complete esta seção com suas explicações, exemplos e dúvidas conforme avançar nas aulas.
+> Espaço para registrar dúvidas e revisões deste módulo.
