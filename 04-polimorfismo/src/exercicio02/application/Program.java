@@ -1,15 +1,5 @@
 package exercicio02.application;
 
-// Classe Program
-// Na classe principal, você deverá:
-// 1. Criar uma lista do tipo Employee.
-// 2. Perguntar quantos funcionários serão cadastrados.
-// 3. Perguntar se o funcionário é gerente (s/n).
-// 4. Solicitar o nome e o salário base.
-// 5. Caso seja gerente, solicitar também o bônus.
-// 6. Instanciar o objeto correspondente e adicioná-lo à lista.
-// 7. Percorrer a lista utilizando for-each e exibir o nome e o salário de cada funcionário.
-
 
 import java.util.ArrayList;
 import java.util.List;
