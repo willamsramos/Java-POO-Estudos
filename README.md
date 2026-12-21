@@ -36,7 +36,7 @@ Abra o módulo na sua IDE (uso o IntelliJ IDEA) e execute a classe desejada dent
 javac -d out $(find src -name "*.java")
 
 # executar um programa (troque pelo nome da classe)
-java -cp out application.Program
+java -cp out exercicio01.application.Program
 ```
 
 ## Observação
