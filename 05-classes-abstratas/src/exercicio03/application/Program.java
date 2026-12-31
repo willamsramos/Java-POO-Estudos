@@ -1,10 +1,9 @@
-package exercicio03.applicatition;
+package exercicio03.application;
 
 import exercicio03.entities.Company;
 import exercicio03.entities.Individual;
 import exercicio03.entities.TaxPayer;
 
-import java.text.ParseException;
 import java.util.ArrayList;
 import java.util.List;
 import java.util.Locale;
@@ -12,7 +11,7 @@ import java.util.Scanner;
 
 public class Program {
 
-  public static void main(String[] args) throws ParseException {
+  public static void main(String[] args) {
 
     Locale.setDefault(Locale.US);
     try (Scanner sc = new Scanner(System.in)) {
@@ -29,7 +28,7 @@ public class Program {
         System.out.print("Name: ");
         sc.nextLine();
         String name = sc.nextLine();
-        System.out.print("Anual income: ");
+        System.out.print("Annual income: ");
         double income = sc.nextDouble();
         if (type == 'i') {
           System.out.print("Health expenditures: ");
