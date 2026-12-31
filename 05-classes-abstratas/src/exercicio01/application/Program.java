@@ -34,5 +34,4 @@ public class Program {
           System.out.printf("Updated balance for account %d: %.2f%n", acc.getNumber(), acc.getBalance());
         }
     }
-
 }
