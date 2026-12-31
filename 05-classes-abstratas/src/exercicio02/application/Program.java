@@ -46,7 +46,6 @@ public class Program {
                 System.out.printf("%.2f%n", shape.area());
             }
 
-            sc.close();
         }
     }
 }
